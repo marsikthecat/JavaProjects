@@ -3,8 +3,6 @@
 A simple desktop Password Manager built with JavaFX featuring password storage, a configurable password generator, 
 and password strength evaluation with full i18n support (English & German).
 
----
-
 ##  Features
 
 ### 📋 Password Vault
@@ -15,8 +13,6 @@ and password strength evaluation with full i18n support (English & German).
 - Toggle visibility of stored passwords
 - Password Encryption using AES
 
----
-
 ### ⚙️ Password Generator
 - Generate secure passwords instantly
 - Configurable options:
@@ -26,13 +22,9 @@ and password strength evaluation with full i18n support (English & German).
 - One-click generation
 - Copy passwords to clipboard with one click
 
----
-
 ### 📊 Password Strength Checker
 - Real-time password strength evaluation
 - Based on entropy calculation (character set + length)
-
----
 
 ## Important
 You need to create an .env file in the root of the project with the following content:
