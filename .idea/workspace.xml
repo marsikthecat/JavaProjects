@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="c36a39b2-fce5-4d41-9651-94fb4f215953" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/gradle.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LICENSE" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/build.gradle.kts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/calculator/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/calculator/build.gradle.kts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/calculator/src/main/java/module-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/calculator/src/main/java/projects/calculator/CalcButton.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/calculator/src/main/java/projects/calculator/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/calculator/src/main/java/projects/calculator/OverlayMenu.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/calculator/src/main/java/projects/calculator/SimpleParser.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/calculator/src/main/resources/styles.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/colorchooser/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/colorchooser/build.gradle.kts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/colorchooser/src/main/java/module-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/colorchooser/src/main/java/projects/colorchooser/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/colorchooser/src/main/java/projects/colorchooser/RgbColor.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/colorchooser/src/main/resources/style.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mentalarithmetic/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mentalarithmetic/build.gradle.kts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mentalarithmetic/src/main/java/module-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mentalarithmetic/src/main/java/projects/mentalarithmetic/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mentalarithmetic/src/main/java/projects/mentalarithmetic/model/Configuration.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mentalarithmetic/src/main/java/projects/mentalarithmetic/model/Task.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mentalarithmetic/src/main/java/projects/mentalarithmetic/model/TaskQueue.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mentalarithmetic/src/main/java/projects/mentalarithmetic/utils/LabeledSpinner.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mentalarithmetic/src/main/java/projects/mentalarithmetic/viewmodel/ViewModel.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mentalarithmetic/src/main/resources/styles.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/passwordmanager/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/passwordmanager/build.gradle.kts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/passwordmanager/src/main/java/module-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/passwordmanager/src/main/java/projects/passwordmanager/Launcher.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/passwordmanager/src/main/java/projects/passwordmanager/Root.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/passwordmanager/src/main/java/projects/passwordmanager/callback/PasswordServiceCallback.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/passwordmanager/src/main/java/projects/passwordmanager/components/PasswordGenerator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/passwordmanager/src/main/java/projects/passwordmanager/components/PasswordList.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/passwordmanager/src/main/java/projects/passwordmanager/data/Password.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/passwordmanager/src/main/java/projects/passwordmanager/data/PasswordEntry.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/passwordmanager/src/main/java/projects/passwordmanager/data/PasswordService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/passwordmanager/src/main/java/projects/passwordmanager/utils/LanguageSwitcher.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/passwordmanager/src/main/java/projects/passwordmanager/utils/PasswordStrengthCalculator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/passwordmanager/src/main/resources/bundles_de_DE.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/passwordmanager/src/main/resources/bundles_en_US.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/passwordmanager/src/main/resources/passwordListView.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/quiz/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/quiz/build.gradle.kts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/quiz/src/main/java/module-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/quiz/src/main/java/projects/quiz/Admin.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/quiz/src/main/java/projects/quiz/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/quiz/src/main/java/projects/quiz/QuestionListener.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/quiz/src/main/java/projects/quiz/components/Option.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/quiz/src/main/java/projects/quiz/components/Question.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/quiz/src/main/java/projects/quiz/components/QuestionSet.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/quiz/src/main/java/projects/quiz/ui/ResultWindow.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/quiz/src/main/resources/styles.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/settings.gradle.kts" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="20" />
+  </component>
+  <component name="ExternalProjectsData">
+    <projectState path="$PROJECT_DIR$">
+      <ProjectState />
+    </projectState>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Kotlin Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GradleScriptDefinitionsStorage" workingDir="$PROJECT_DIR$" gradleHome="C:\Program Files\gradle-9.5.0" javaHome="C:\Program Files\Java\jdk-25" gradleVersion="9.5.0" />
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3N4NnEMr0XcPkT3QPBhWQjiKlxC" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Gradle.JavaProjects [:calculator:projects.calculator.Main.main()].executor": "Run",
+    "Gradle.JavaProjects [:colorchooser:projects.colorchooser.Main.main()].executor": "Run",
+    "Gradle.JavaProjects [:mentalarithmetic:projects.mentalarithmetic.Main.main()].executor": "Run",
+    "Gradle.JavaProjects [:passwordmanager:projects.passwordmanager.Launcher.main()].executor": "Run",
+    "Gradle.JavaProjects [:quiz:projects.quiz.Main.main()].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Marsik/JavaProjects",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Marsik\JavaProjects" />
+      <recent name="C:\Marsik\JavaProjects\quiz" />
+      <recent name="C:\Marsik\JavaProjects\passwordmanager" />
+      <recent name="C:\Marsik\JavaProjects\mentalarithmetic" />
+      <recent name="C:\Marsik\JavaProjects\calculator" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Marsik\JavaProjects" />
+      <recent name="C:\Marsik\JavaProjects\colorchooser\src\main\resources" />
+      <recent name="C:\Marsik\JavaProjects\colorchooser" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-2fc7cc6b9a17-intellij.indexing.shared.core-IU-253.33514.17" />
+        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-IU-253.33514.17" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="c36a39b2-fce5-4d41-9651-94fb4f215953" name="Changes" comment="" />
+      <created>1796502547456</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796502547456</updated>
+      <workItem from="1796502549391" duration="843000" />
+      <workItem from="1796503476081" duration="5813000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
