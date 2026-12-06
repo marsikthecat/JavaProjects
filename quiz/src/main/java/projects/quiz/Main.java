@@ -23,7 +23,7 @@ import javafx.stage.Stage;
  * Admin: 168 lines.
  * Main: 100 lines.
  * QuestionListener: 124 lines.
- * Total: 690 lines + 43 lines CSS.
+ * Total: 590 lines + 43 lines CSS.
  */
 
 public class Main extends Application {

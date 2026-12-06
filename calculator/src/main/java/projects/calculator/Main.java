@@ -26,7 +26,7 @@ import javafx.stage.Stage;
  * CalcButton: 52 lines.
  * SimpleParser: 137 lines.
  * OverlayMenu: 468 lines.
- * 1011 lines + 17 lines CSS.
+ * 1007 lines + 17 lines CSS.
  */
 public class Main extends Application {
 

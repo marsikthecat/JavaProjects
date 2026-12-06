@@ -34,7 +34,7 @@ public class ResultWindow extends VBox {
   }
 
   /**
-   * Constructor for ResultWindow.
+   * Initialize the ResultWindow.
    */
   public void init(int correct, int total, QuestionListener questionListener) {
     resultLabel.setText("Correct: " + correct + " / " + total);
